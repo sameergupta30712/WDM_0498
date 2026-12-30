@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+
+        .navbar {
+            background-color: black;
+            overflow: hidden;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            float: left;
+        }
+
+        .navbar a:hover {
+            background-color: orange;
+            color: black;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .box {
+            display: inline-block;
+            background-color: lightblue;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="content">
+
+        <h2>Welcome to Our Website</h2>
+
+        <div class="box">Home Section</div>
+        <div class="box">About Section</div>
+        <div class="box">Services Section</div>
+
+        <div class="clear"></div>
+
+        <p>This webpage demonstrates block, inline,
+        inline-block, float and clear properties.</p>
+
+    </div>
+
+</body>
+</html>
