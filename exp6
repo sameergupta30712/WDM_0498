@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Product Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .product {
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+        }
+
+        h2 {
+            color: blue;
+        }
+
+        p {
+            color: #333;
+            font-size: 16px;
+        }
+
+        .price {
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: orange;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="product">
+
+        <h2>Smartphone</h2>
+
+        <img src="https://via.placeholder.com/200"
+        alt="Smartphone">
+
+        <p>Latest Smartphone with advanced features.</p>
+
+        <p class="price">Price: Rs. 15,999</p>
+
+        <p>Features:</p>
+        <p>128GB Storage | 8GB RAM</p>
+
+        <button>Add to Cart</button>
+
+    </div>
+
+</body>
+</html>
