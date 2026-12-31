@@ -1,0 +1,26 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#f4f4f8;color:#1c1c28;counter-reset:items total;padding-bottom:env(safe-area-inset-bottom,0px)}
+header{background:#4b2aad;color:#fff;text-align:center;padding:calc(16px + env(safe-area-inset-top,0px)) 16px 16px}
+main{max-width:900px;margin:auto;padding:12px}
+input[type=radio],input[type=checkbox]{position:absolute;opacity:0}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+nav span{display:block;background:#fff;padding:8px 12px;border-radius:8px;cursor:pointer}
+nav input:checked+span{background:#4b2aad;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{background:#fff;border-radius:12px;padding:14px;text-align:center}
+.icon{font-size:56px}
+.card label span{display:block;background:#ffb000;border-radius:8px;padding:9px;margin-top:8px;cursor:pointer}
+.card label span::after{content:"Add to Cart"}
+.card input:checked+span{background:#2e7d32;color:#fff}
+.card input:checked+span::after{content:"✓ Added (tap to remove)"}
+input:focus-visible+span{outline:3px solid #1c1c28}
+.cart{position:sticky;bottom:0;background:#fff;border-top:3px solid #4b2aad;padding:12px;margin-top:12px}
+.sum::after{content:"🛒 Items: " counter(items) " | Total: Rs. " counter(total);font-weight:bold}
+details{display:none;margin-top:8px}
+body:has(.card input:checked) details{display:block}
+summary{background:#ffb000;padding:10px;border-radius:8px;text-align:center;cursor:pointer}
+body:has(#e:checked) .card:not(.e){position:absolute;left:-9999px}
+body:has(#f:checked) .card:not(.f){position:absolute;left:-9999px}
+body:has(#b:checked) .card:not(.b){position:absolute;left:-9999px}
+body:has(#h:checked) .card:not(.h){position:absolute;left:-9999px}
+.icon img{width:80px;height:80px}
